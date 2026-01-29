@@ -1,0 +1,18 @@
+body {
+  background-color: #eef2f7;          /* Background color */
+  font-family: "Segoe UI", Tahoma;    /* Font styling */
+}
+
+button {
+  background-color: #0077cc;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #005fa3;
+}
